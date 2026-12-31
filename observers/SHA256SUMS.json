@@ -1,0 +1,23 @@
+{
+  "EmuMotionDisplacementObserver.zip": "30f9cc39ef529c800739448ed4b1952dba027ea6d207443baff44943a399cea1",
+  "EmuMotionFallKnockbackObserver.zip": "622d690282d84a5e4eebd875f4b58c7d6e491081bedca290132f28b1f8b82be5",
+  "EmuMotionPermissionObserver.zip": "aa58cf4792db35c67f95f9833369142b200e2245dd3c500831bb4d286b134af3",
+  "EmuMotionPositionFacingObserver.zip": "9764aff0c967eda0bebdb8ec995fce008e7ee2951bad4b7d905173e40a613bb3",
+  "EmuMotionSpeedObserver.zip": "47ff2935796396e44c4259cbd435f5277ebe10cc9984b0a61b746eac189143b6",
+  "EmuActionRangeObserver.zip": "9fbcd6ee41bdb172d76eb2e8baeb7b746df979ff0829eb49872b6f795bca8c80",
+  "EmuHitboxRadiusObserver.zip": "6a5f37a577ca85b5615fc62a6b3c80b5f8ecf89e52847b1e22080a9d5aee465d",
+  "EmuActionConditionObserver.zip": "bb5eaa95f9da0bc401c8694eb7d7441d34eff2b3afc9e4ec32b8ffcc9f1540cc",
+  "EmuCastTimingObserver.zip": "357e03808508970b4642d2ff124b06cd12f78720fda30066ad1f3735eddffb0f",
+  "EmuRecastDataObserver.zip": "326d5b9e03b0ab7fc3527457963573371f00abc70447d671afd22124b48e6dd3",
+  "EmuActionDisplacementObserver.zip": "d24f9cbdd87ac7fd9efd61e5ceffba5c3ff241c747064b098bc410fda9489daa",
+  "EmuStatusEffectsObserver.zip": "af55821f855f1c067247bdc61d6a98b56e3f3dd78ae278688ae1d4a507aab153",
+  "EmuClientStatusMonitor.zip": "d975e375e132b388144c6bff9cba1c315dbb6738fc7c63f0e0c255a84ccb53ed",
+  "EmuDisplayPrivacyMonitor.zip": "82083833ec845ee39268ed330665e19bd4a1fd535f7fcf7257ae0bb53077373c",
+  "EmuFishingMonitor.zip": "1a9fafea0e5b66f69db1254d794df8bf5774624d174c5c0299b42cc954bba369",
+  "EmuGrandCompanyMonitor.zip": "d93a857ff892e7b9f4c2f3e5f249c556a130e8d176d98c9e8ccb134870aeafda",
+  "EmuMapPointMonitor.zip": "13ddd531905d32f2a87ed4f68720f325e8d25bdbc38e322a2382fc4798d3aa71",
+  "EmuPvPContextMonitor.zip": "24d492b7d897caa1651492693ed0ea78ce37daf9655d5c3a95f9ff1d09298352",
+  "EmuRadarMonitor.zip": "8a1e601d329903c06a7bad9a2b0bd222af601c33746fa3dd70f7bb6e7190da85",
+  "EmuTargetStatusMonitor.zip": "91b25c75d15e2a560848ed8f08c15e699ab81dcc7898daba18f8b28b0182bac8",
+  "EmuVisualDisplayMonitor.zip": "e129a7a1fb19fd63cb1690aca8e51cbe1debd4d16726c5ea5f84c08d38db3dae"
+}
