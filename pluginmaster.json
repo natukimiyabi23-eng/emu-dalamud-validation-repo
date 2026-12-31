@@ -1,0 +1,443 @@
+[
+  {
+    "Author": "Emulator Validation Lab",
+    "Name": "検証ラボ：行動変位",
+    "InternalName": "EmuActionDisplacementLabUI",
+    "AssemblyVersion": "0.1.0.0",
+    "DalamudApiLevel": 15,
+    "ApplicableVersion": "any",
+    "Description": "合成データの事前検証結果を表示し、内蔵フィクスチャの整合性を確認する。実ゲーム・サーバー状態にアクセスしない独立UI。",
+    "Punchline": "合成データの検証表示（実ゲーム操作なし）",
+    "Tags": [
+      "test",
+      "validation",
+      "offline"
+    ],
+    "CanUnloadAsync": false,
+    "LoadRequiredState": 0,
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/natukimiyabi23-eng/emu-dalamud-validation-repo/main/EmuActionDisplacementLabUI.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/natukimiyabi23-eng/emu-dalamud-validation-repo/main/EmuActionDisplacementLabUI.zip"
+  },
+  {
+    "Author": "Emulator Validation Lab",
+    "Name": "検証ラボ：行動ロック",
+    "InternalName": "EmuActionLockLabUI",
+    "AssemblyVersion": "0.1.0.0",
+    "DalamudApiLevel": 15,
+    "ApplicableVersion": "any",
+    "Description": "合成データの事前検証結果を表示し、内蔵フィクスチャの整合性を確認する。実ゲーム・サーバー状態にアクセスしない独立UI。",
+    "Punchline": "合成データの検証表示（実ゲーム操作なし）",
+    "Tags": [
+      "test",
+      "validation",
+      "offline"
+    ],
+    "CanUnloadAsync": false,
+    "LoadRequiredState": 0,
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/natukimiyabi23-eng/emu-dalamud-validation-repo/main/EmuActionLockLabUI.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/natukimiyabi23-eng/emu-dalamud-validation-repo/main/EmuActionLockLabUI.zip"
+  },
+  {
+    "Author": "Emulator Validation Lab",
+    "Name": "検証ラボ：射程判定",
+    "InternalName": "EmuActionRangeLabUI",
+    "AssemblyVersion": "0.1.0.0",
+    "DalamudApiLevel": 15,
+    "ApplicableVersion": "any",
+    "Description": "合成データの事前検証結果を表示し、内蔵フィクスチャの整合性を確認する。実ゲーム・サーバー状態にアクセスしない独立UI。",
+    "Punchline": "合成データの検証表示（実ゲーム操作なし）",
+    "Tags": [
+      "test",
+      "validation",
+      "offline"
+    ],
+    "CanUnloadAsync": false,
+    "LoadRequiredState": 0,
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/natukimiyabi23-eng/emu-dalamud-validation-repo/main/EmuActionRangeLabUI.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/natukimiyabi23-eng/emu-dalamud-validation-repo/main/EmuActionRangeLabUI.zip"
+  },
+  {
+    "Author": "Emulator Validation Lab",
+    "Name": "検証ラボ：詠唱タイミング",
+    "InternalName": "EmuCastTimingLabUI",
+    "AssemblyVersion": "0.1.0.0",
+    "DalamudApiLevel": 15,
+    "ApplicableVersion": "any",
+    "Description": "合成データの事前検証結果を表示し、内蔵フィクスチャの整合性を確認する。実ゲーム・サーバー状態にアクセスしない独立UI。",
+    "Punchline": "合成データの検証表示（実ゲーム操作なし）",
+    "Tags": [
+      "test",
+      "validation",
+      "offline"
+    ],
+    "CanUnloadAsync": false,
+    "LoadRequiredState": 0,
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/natukimiyabi23-eng/emu-dalamud-validation-repo/main/EmuCastTimingLabUI.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/natukimiyabi23-eng/emu-dalamud-validation-repo/main/EmuCastTimingLabUI.zip"
+  },
+  {
+    "Author": "Emulator Validation Lab",
+    "Name": "検証ラボ：ダイアログ表示",
+    "InternalName": "EmuDialogPreviewLabUI",
+    "AssemblyVersion": "0.1.0.0",
+    "DalamudApiLevel": 15,
+    "ApplicableVersion": "any",
+    "Description": "合成データの事前検証結果を表示し、内蔵フィクスチャの整合性を確認する。実ゲーム・サーバー状態にアクセスしない独立UI。",
+    "Punchline": "合成データの検証表示（実ゲーム操作なし）",
+    "Tags": [
+      "test",
+      "validation",
+      "offline"
+    ],
+    "CanUnloadAsync": false,
+    "LoadRequiredState": 0,
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/natukimiyabi23-eng/emu-dalamud-validation-repo/main/EmuDialogPreviewLabUI.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/natukimiyabi23-eng/emu-dalamud-validation-repo/main/EmuDialogPreviewLabUI.zip"
+  },
+  {
+    "Author": "Emulator Validation Lab",
+    "Name": "検証ラボ：プライバシー表示",
+    "InternalName": "EmuDisplayPrivacyLabUI",
+    "AssemblyVersion": "0.1.0.0",
+    "DalamudApiLevel": 15,
+    "ApplicableVersion": "any",
+    "Description": "合成データの事前検証結果を表示し、内蔵フィクスチャの整合性を確認する。実ゲーム・サーバー状態にアクセスしない独立UI。",
+    "Punchline": "合成データの検証表示（実ゲーム操作なし）",
+    "Tags": [
+      "test",
+      "validation",
+      "offline"
+    ],
+    "CanUnloadAsync": false,
+    "LoadRequiredState": 0,
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/natukimiyabi23-eng/emu-dalamud-validation-repo/main/EmuDisplayPrivacyLabUI.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/natukimiyabi23-eng/emu-dalamud-validation-repo/main/EmuDisplayPrivacyLabUI.zip"
+  },
+  {
+    "Author": "Emulator Validation Lab",
+    "Name": "検証ラボ：釣りモーション時刻",
+    "InternalName": "EmuFishingTimingLabUI",
+    "AssemblyVersion": "0.1.0.0",
+    "DalamudApiLevel": 15,
+    "ApplicableVersion": "any",
+    "Description": "合成データの事前検証結果を表示し、内蔵フィクスチャの整合性を確認する。実ゲーム・サーバー状態にアクセスしない独立UI。",
+    "Punchline": "合成データの検証表示（実ゲーム操作なし）",
+    "Tags": [
+      "test",
+      "validation",
+      "offline"
+    ],
+    "CanUnloadAsync": false,
+    "LoadRequiredState": 0,
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/natukimiyabi23-eng/emu-dalamud-validation-repo/main/EmuFishingTimingLabUI.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/natukimiyabi23-eng/emu-dalamud-validation-repo/main/EmuFishingTimingLabUI.zip"
+  },
+  {
+    "Author": "Emulator Validation Lab",
+    "Name": "検証ラボ：当たり判定半径",
+    "InternalName": "EmuHitboxRadiusLabUI",
+    "AssemblyVersion": "0.1.0.0",
+    "DalamudApiLevel": 15,
+    "ApplicableVersion": "any",
+    "Description": "合成データの事前検証結果を表示し、内蔵フィクスチャの整合性を確認する。実ゲーム・サーバー状態にアクセスしない独立UI。",
+    "Punchline": "合成データの検証表示（実ゲーム操作なし）",
+    "Tags": [
+      "test",
+      "validation",
+      "offline"
+    ],
+    "CanUnloadAsync": false,
+    "LoadRequiredState": 0,
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/natukimiyabi23-eng/emu-dalamud-validation-repo/main/EmuHitboxRadiusLabUI.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/natukimiyabi23-eng/emu-dalamud-validation-repo/main/EmuHitboxRadiusLabUI.zip"
+  },
+  {
+    "Author": "Emulator Validation Lab",
+    "Name": "検証ラボ：マップマーカー表示",
+    "InternalName": "EmuMapMarkerLabUI",
+    "AssemblyVersion": "0.1.0.0",
+    "DalamudApiLevel": 15,
+    "ApplicableVersion": "any",
+    "Description": "合成データの事前検証結果を表示し、内蔵フィクスチャの整合性を確認する。実ゲーム・サーバー状態にアクセスしない独立UI。",
+    "Punchline": "合成データの検証表示（実ゲーム操作なし）",
+    "Tags": [
+      "test",
+      "validation",
+      "offline"
+    ],
+    "CanUnloadAsync": false,
+    "LoadRequiredState": 0,
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/natukimiyabi23-eng/emu-dalamud-validation-repo/main/EmuMapMarkerLabUI.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/natukimiyabi23-eng/emu-dalamud-validation-repo/main/EmuMapMarkerLabUI.zip"
+  },
+  {
+    "Author": "Emulator Validation Lab",
+    "Name": "検証ラボ：移動変位",
+    "InternalName": "EmuMotionDisplacementLabUI",
+    "AssemblyVersion": "0.1.0.0",
+    "DalamudApiLevel": 15,
+    "ApplicableVersion": "any",
+    "Description": "合成データの事前検証結果を表示し、内蔵フィクスチャの整合性を確認する。実ゲーム・サーバー状態にアクセスしない独立UI。",
+    "Punchline": "合成データの検証表示（実ゲーム操作なし）",
+    "Tags": [
+      "test",
+      "validation",
+      "offline"
+    ],
+    "CanUnloadAsync": false,
+    "LoadRequiredState": 0,
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/natukimiyabi23-eng/emu-dalamud-validation-repo/main/EmuMotionDisplacementLabUI.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/natukimiyabi23-eng/emu-dalamud-validation-repo/main/EmuMotionDisplacementLabUI.zip"
+  },
+  {
+    "Author": "Emulator Validation Lab",
+    "Name": "検証ラボ：落下・ノックバック",
+    "InternalName": "EmuMotionFallKnockbackLabUI",
+    "AssemblyVersion": "0.1.0.0",
+    "DalamudApiLevel": 15,
+    "ApplicableVersion": "any",
+    "Description": "合成データの事前検証結果を表示し、内蔵フィクスチャの整合性を確認する。実ゲーム・サーバー状態にアクセスしない独立UI。",
+    "Punchline": "合成データの検証表示（実ゲーム操作なし）",
+    "Tags": [
+      "test",
+      "validation",
+      "offline"
+    ],
+    "CanUnloadAsync": false,
+    "LoadRequiredState": 0,
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/natukimiyabi23-eng/emu-dalamud-validation-repo/main/EmuMotionFallKnockbackLabUI.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/natukimiyabi23-eng/emu-dalamud-validation-repo/main/EmuMotionFallKnockbackLabUI.zip"
+  },
+  {
+    "Author": "Emulator Validation Lab",
+    "Name": "検証ラボ：移動許可",
+    "InternalName": "EmuMotionPermissionLabUI",
+    "AssemblyVersion": "0.1.0.0",
+    "DalamudApiLevel": 15,
+    "ApplicableVersion": "any",
+    "Description": "合成データの事前検証結果を表示し、内蔵フィクスチャの整合性を確認する。実ゲーム・サーバー状態にアクセスしない独立UI。",
+    "Punchline": "合成データの検証表示（実ゲーム操作なし）",
+    "Tags": [
+      "test",
+      "validation",
+      "offline"
+    ],
+    "CanUnloadAsync": false,
+    "LoadRequiredState": 0,
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/natukimiyabi23-eng/emu-dalamud-validation-repo/main/EmuMotionPermissionLabUI.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/natukimiyabi23-eng/emu-dalamud-validation-repo/main/EmuMotionPermissionLabUI.zip"
+  },
+  {
+    "Author": "Emulator Validation Lab",
+    "Name": "検証ラボ：位置・向き",
+    "InternalName": "EmuMotionPositionFacingLabUI",
+    "AssemblyVersion": "0.1.0.0",
+    "DalamudApiLevel": 15,
+    "ApplicableVersion": "any",
+    "Description": "合成データの事前検証結果を表示し、内蔵フィクスチャの整合性を確認する。実ゲーム・サーバー状態にアクセスしない独立UI。",
+    "Punchline": "合成データの検証表示（実ゲーム操作なし）",
+    "Tags": [
+      "test",
+      "validation",
+      "offline"
+    ],
+    "CanUnloadAsync": false,
+    "LoadRequiredState": 0,
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/natukimiyabi23-eng/emu-dalamud-validation-repo/main/EmuMotionPositionFacingLabUI.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/natukimiyabi23-eng/emu-dalamud-validation-repo/main/EmuMotionPositionFacingLabUI.zip"
+  },
+  {
+    "Author": "Emulator Validation Lab",
+    "Name": "検証ラボ：移動速度",
+    "InternalName": "EmuMotionSpeedLabUI",
+    "AssemblyVersion": "0.1.0.0",
+    "DalamudApiLevel": 15,
+    "ApplicableVersion": "any",
+    "Description": "合成データの事前検証結果を表示し、内蔵フィクスチャの整合性を確認する。実ゲーム・サーバー状態にアクセスしない独立UI。",
+    "Punchline": "合成データの検証表示（実ゲーム操作なし）",
+    "Tags": [
+      "test",
+      "validation",
+      "offline"
+    ],
+    "CanUnloadAsync": false,
+    "LoadRequiredState": 0,
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/natukimiyabi23-eng/emu-dalamud-validation-repo/main/EmuMotionSpeedLabUI.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/natukimiyabi23-eng/emu-dalamud-validation-repo/main/EmuMotionSpeedLabUI.zip"
+  },
+  {
+    "Author": "Emulator Validation Lab",
+    "Name": "検証ラボ：レーダー表示",
+    "InternalName": "EmuRadarLabUI",
+    "AssemblyVersion": "0.1.0.0",
+    "DalamudApiLevel": 15,
+    "ApplicableVersion": "any",
+    "Description": "合成データの事前検証結果を表示し、内蔵フィクスチャの整合性を確認する。実ゲーム・サーバー状態にアクセスしない独立UI。",
+    "Punchline": "合成データの検証表示（実ゲーム操作なし）",
+    "Tags": [
+      "test",
+      "validation",
+      "offline"
+    ],
+    "CanUnloadAsync": false,
+    "LoadRequiredState": 0,
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/natukimiyabi23-eng/emu-dalamud-validation-repo/main/EmuRadarLabUI.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/natukimiyabi23-eng/emu-dalamud-validation-repo/main/EmuRadarLabUI.zip"
+  },
+  {
+    "Author": "Emulator Validation Lab",
+    "Name": "検証ラボ：階級表示",
+    "InternalName": "EmuRankPresentationLabUI",
+    "AssemblyVersion": "0.1.0.0",
+    "DalamudApiLevel": 15,
+    "ApplicableVersion": "any",
+    "Description": "合成データの事前検証結果を表示し、内蔵フィクスチャの整合性を確認する。実ゲーム・サーバー状態にアクセスしない独立UI。",
+    "Punchline": "合成データの検証表示（実ゲーム操作なし）",
+    "Tags": [
+      "test",
+      "validation",
+      "offline"
+    ],
+    "CanUnloadAsync": false,
+    "LoadRequiredState": 0,
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/natukimiyabi23-eng/emu-dalamud-validation-repo/main/EmuRankPresentationLabUI.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/natukimiyabi23-eng/emu-dalamud-validation-repo/main/EmuRankPresentationLabUI.zip"
+  },
+  {
+    "Author": "Emulator Validation Lab",
+    "Name": "検証ラボ：再使用タイミング",
+    "InternalName": "EmuRecastTimingLabUI",
+    "AssemblyVersion": "0.1.0.0",
+    "DalamudApiLevel": 15,
+    "ApplicableVersion": "any",
+    "Description": "合成データの事前検証結果を表示し、内蔵フィクスチャの整合性を確認する。実ゲーム・サーバー状態にアクセスしない独立UI。",
+    "Punchline": "合成データの検証表示（実ゲーム操作なし）",
+    "Tags": [
+      "test",
+      "validation",
+      "offline"
+    ],
+    "CanUnloadAsync": false,
+    "LoadRequiredState": 0,
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/natukimiyabi23-eng/emu-dalamud-validation-repo/main/EmuRecastTimingLabUI.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/natukimiyabi23-eng/emu-dalamud-validation-repo/main/EmuRecastTimingLabUI.zip"
+  },
+  {
+    "Author": "Emulator Validation Lab",
+    "Name": "検証ラボ：統計表示",
+    "InternalName": "EmuStatisticsPreviewLabUI",
+    "AssemblyVersion": "0.1.0.0",
+    "DalamudApiLevel": 15,
+    "ApplicableVersion": "any",
+    "Description": "合成データの事前検証結果を表示し、内蔵フィクスチャの整合性を確認する。実ゲーム・サーバー状態にアクセスしない独立UI。",
+    "Punchline": "合成データの検証表示（実ゲーム操作なし）",
+    "Tags": [
+      "test",
+      "validation",
+      "offline"
+    ],
+    "CanUnloadAsync": false,
+    "LoadRequiredState": 0,
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/natukimiyabi23-eng/emu-dalamud-validation-repo/main/EmuStatisticsPreviewLabUI.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/natukimiyabi23-eng/emu-dalamud-validation-repo/main/EmuStatisticsPreviewLabUI.zip"
+  },
+  {
+    "Author": "Emulator Validation Lab",
+    "Name": "検証ラボ：状態効果",
+    "InternalName": "EmuStatusEffectsLabUI",
+    "AssemblyVersion": "0.1.0.0",
+    "DalamudApiLevel": 15,
+    "ApplicableVersion": "any",
+    "Description": "合成データの事前検証結果を表示し、内蔵フィクスチャの整合性を確認する。実ゲーム・サーバー状態にアクセスしない独立UI。",
+    "Punchline": "合成データの検証表示（実ゲーム操作なし）",
+    "Tags": [
+      "test",
+      "validation",
+      "offline"
+    ],
+    "CanUnloadAsync": false,
+    "LoadRequiredState": 0,
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/natukimiyabi23-eng/emu-dalamud-validation-repo/main/EmuStatusEffectsLabUI.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/natukimiyabi23-eng/emu-dalamud-validation-repo/main/EmuStatusEffectsLabUI.zip"
+  },
+  {
+    "Author": "Emulator Validation Lab",
+    "Name": "検証ラボ：対象状態表示",
+    "InternalName": "EmuTargetStatusLabUI",
+    "AssemblyVersion": "0.1.0.0",
+    "DalamudApiLevel": 15,
+    "ApplicableVersion": "any",
+    "Description": "合成データの事前検証結果を表示し、内蔵フィクスチャの整合性を確認する。実ゲーム・サーバー状態にアクセスしない独立UI。",
+    "Punchline": "合成データの検証表示（実ゲーム操作なし）",
+    "Tags": [
+      "test",
+      "validation",
+      "offline"
+    ],
+    "CanUnloadAsync": false,
+    "LoadRequiredState": 0,
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/natukimiyabi23-eng/emu-dalamud-validation-repo/main/EmuTargetStatusLabUI.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/natukimiyabi23-eng/emu-dalamud-validation-repo/main/EmuTargetStatusLabUI.zip"
+  },
+  {
+    "Author": "Emulator Validation Lab",
+    "Name": "検証ラボ：表示スケール",
+    "InternalName": "EmuVisualScaleLabUI",
+    "AssemblyVersion": "0.1.0.0",
+    "DalamudApiLevel": 15,
+    "ApplicableVersion": "any",
+    "Description": "合成データの事前検証結果を表示し、内蔵フィクスチャの整合性を確認する。実ゲーム・サーバー状態にアクセスしない独立UI。",
+    "Punchline": "合成データの検証表示（実ゲーム操作なし）",
+    "Tags": [
+      "test",
+      "validation",
+      "offline"
+    ],
+    "CanUnloadAsync": false,
+    "LoadRequiredState": 0,
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/natukimiyabi23-eng/emu-dalamud-validation-repo/main/EmuVisualScaleLabUI.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/natukimiyabi23-eng/emu-dalamud-validation-repo/main/EmuVisualScaleLabUI.zip"
+  }
+]
